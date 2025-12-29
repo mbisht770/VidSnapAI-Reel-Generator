@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# User uploads & generated files
+user_uploads/
+static/reels/
+
+# Audio / Video
+*.mp3
+*.mp4
+
+# Secrets
+config.py
+
+# OS
+.DS_Store
+
+
+
+
+
